@@ -38,17 +38,15 @@ To achieve this, this project is splited into following steps. The related files
 
 Completed:
 
-  0. Generate stimulated data through Synthea and modify patients' ethnecity group and address information to suit Australia's situation. (Idealy, users should use their own database. This process is only for developers.)
+  0. [Generate stimulated data through Synthea](https://github.com/Clinical-Informatics-Collaborative/Clinical_Dashboard_24sem1/tree/main/0.%20data%20generation "Generate stimulated data through Synthea") and modify patients' ethnecity group and address information to suit Australia's situation. (Idealy, users should use their own database. This process is only for developers.)
 
-  1. Create Redcap project, fit the generated data into redcap upload template and upload to the desired project through API. For merging and uploading data, refer to 1st intake's work [Redcap Upload](https://github.com/Clinical-Informatics-Collaborative/clinical_dashboards/tree/main/Redcap "Redcap Upload"). There are 3 project in total for demostration: 2 standard project and 1 non-standard project (with wrong column name).
+  1. [Create Redcap project](https://github.com/Clinical-Informatics-Collaborative/Clinical_Dashboard_24sem1/tree/main/1.%20Upload%20file%20to%20Redcap "Create Redcap project"), fit the generated data into redcap upload template and upload to the desired project through API. For merging and uploading data, refer to 1st intake's work [Redcap Upload](https://github.com/Clinical-Informatics-Collaborative/clinical_dashboards/tree/main/Redcap "Redcap Upload"). There are 3 project in total for demostration: 2 standard project and 1 non-standard project (with wrong column name).
 
-  2. Connect to WEHI R Shiny server and fetch data from Redcap Project using API.
+  2. [Connect to WEHI R Shiny server](https://github.com/Clinical-Informatics-Collaborative/Clinical_Dashboard_24sem1/tree/main/2.%20Redcap%20to%20Rshiny "Connect to WEHI R Shiny server") and fetch data from Redcap Project using API.
 
-  3. Using MongoDB, establish an intermediary database for faster retrieval of data from the database.
+  3. [Using MongoDB](https://github.com/Clinical-Informatics-Collaborative/Clinical_Dashboard_24sem1/tree/main/3.%20External%20Database "Using MongoDB"), establish an intermediary database for faster retrieval of data from the database.
 
-In Progress:
-
-  4. Build R Shiny UI and Server and launch the website.
+  4. [Build R Shiny](https://github.com/Clinical-Informatics-Collaborative/Clinical_Dashboard_24sem1/tree/main/4.%20R%20shiny "Build R Shiny") UI and Server and launch the website.
 
 ## Q&A
   1. **What programming languages / tools should I know in advance in order to understand your work?**    
