@@ -7,9 +7,9 @@ This project is building with Python and R Shiny.
 This project aims to developing a clinical dashboard utilizing R Shiny, designed display the visualization of a certain clinical database sourced from Redcap. The dashboard offers users the ability to explore the disease of interest, including its distribution across melbourne or Victoria, comparisons of death rates associated with 2 popular medications, as well as analyses of disease prevalence across various variables, including ethnicity and income levels.
 
 RedCap project can be found:
-1. [TEST Ischemic heart disease in melbourne](https://redcap.wehi.edu.au/redcap_v14.1.5/ProjectSetup/index.php?pid=658"TEST Ischemic heart disease in melbourne")          
-2. [TEST diabetes in melbourne] (https://redcap.wehi.edu.au/redcap_v14.1.5/ProjectSetup/index.php?pid=656 "TEST diabetes in melbourne")        
-3. [TEST Non-standard Dataset] (https://redcap.wehi.edu.au/redcap_v14.1.5/ProjectSetup/index.php?pid=657 "TEST Non-standard Dataset")         
+1. [TEST Ischemic heart disease in melbourne](https://redcap.wehi.edu.au/redcap_v14.1.5/ProjectSetup/index.php?pid=658 "TEST Ischemic heart disease in melbourne")          
+2. [TEST diabetes in melbourne](https://redcap.wehi.edu.au/redcap_v14.1.5/ProjectSetup/index.php?pid=656 "TEST diabetes in melbourne")        
+3. [TEST Non-standard Dataset](https://redcap.wehi.edu.au/redcap_v14.1.5/ProjectSetup/index.php?pid=657 "TEST Non-standard Dataset")         
 Please note that throughout the development, all utilized databases are simulated data to ensure privacy and confidentiality.         
 _Notice that you need a RedCap account to access these databases._       
 
