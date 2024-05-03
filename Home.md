@@ -14,7 +14,7 @@ Please note that throughout the development, all utilized databases are simulate
 _Notice that you need a RedCap account to access these databases._       
 
 ## Website Preview
-**You can access the Clinical Dashboard Website through this link: [Clinical Dashboard](http://115.146.87.171:3838/sample-apps/Clinical_Dashboard/ "Clinical Dashboard").**      
+**You can access the Clinical Dashboard Website through this link: [Clinical Dashboard](http://203.101.229.172:3838/redcap-portal/ "Clinical Dashboard").**      
 _Notice that this website may expired after 3 months. If you cannot view this website, refer to the following preview for its functions._        
 
 1. Welcome Page:
