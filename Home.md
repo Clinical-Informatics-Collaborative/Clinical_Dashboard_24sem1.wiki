@@ -59,7 +59,7 @@ Completed:
      Check folders of your interest. There are detailed README.md for every steps and some useful guides to navigate you through the project.       
   4. **Where are your final presentation recording and slides?**         
      You can find the final presentation recording and slides here:
-    [presentation slide](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Clinical%20Dashboards/2024%20Clinical%20Dashboard%20final%20presentation.pptx?d=wd9ea6c73a3de40baafd8cdd6999bf60f&csf=1&web=1&e=tqGzpG "presentation slide")       
+    [presentation slide](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Clinical%20Dashboards/2024%20Clinical%20Dashboard%20final%20presentation%20final.pptx?d=wffa20ab209444ecd91382557e4f4f9da&csf=1&web=1&e=CClSeW "presentation slide")       
      _Notice that you need a WEHI email to access this folder._
   5. **Any suggestion on possible topics for next intake students?**        
      There are some ideas:        
