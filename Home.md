@@ -69,3 +69,4 @@ Completed:
        iv. Take user input API and generate customized visualization.         
   6. **Why create project with only 1 disease rather than create a project with multiple disease and build a filter for them on website?**       
      This is because of the nature of the Redcap project. Rather than a hospital-like dataset with multiple disease, Redcap projects usually focus on studying one disease. Thus we change our databases generating process in step 0 Data Generation.
+## [Link to final presentation](https://wehieduau-my.sharepoint.com/:v:/r/personal/mosbergen_r_wehi_edu_au/Documents/Recordings/Clinical%20Dashboard-20240515_110528-Meeting%20Recording.mp4?csf=1&web=1&e=BudFJf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D "Link to final presentation")
